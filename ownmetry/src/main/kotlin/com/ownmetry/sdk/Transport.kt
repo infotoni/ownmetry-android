@@ -33,6 +33,7 @@ internal class Transport(private val config: OwnmetryConfig) {
         return try {
             conn.requestMethod = "POST"
             conn.setRequestProperty("Content-Type", "application/json")
+            conn.setRequestProperty("Accept", "*/*")
             conn.setRequestProperty("Authorization", "Bearer ${config.token}")
             conn.connectTimeout = TIMEOUT_MS
             conn.readTimeout = TIMEOUT_MS
