@@ -9,7 +9,7 @@ una app Android. Sin dependencias externas (solo `HttpURLConnection` y
 ### Maven Central (próximamente)
 
 ```kotlin
-implementation("com.ownmetry:ownmetry-android:0.1.1")
+implementation("com.ownmetry:ownmetry-android:0.2.0")
 ```
 
 ### JitPack
@@ -20,7 +20,7 @@ dependencyResolutionManagement {
     repositories { maven { url = uri("https://jitpack.io") } }
 }
 // build.gradle.kts
-implementation("com.github.infotoni:ownmetry-android:0.1.1")
+implementation("com.github.infotoni:ownmetry-android:0.2.0")
 ```
 
 ### Sin gestor (desarrollo)
